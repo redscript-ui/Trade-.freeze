@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://pastefy.app/K0Yy5NQE/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/redscript-ui/froze/refs/heads/main/rbofficial/lua"))()
